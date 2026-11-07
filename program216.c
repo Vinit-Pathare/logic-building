@@ -21,11 +21,11 @@ void Pattern(int iRow,int iCol)
         {
             if((j%2)==0)
             {
-                printf("#\t");
+                printf("@\t");
             }
             else
             {
-                printf("@\t");
+                printf("#\t");
             }
         }
         printf("\n\n");

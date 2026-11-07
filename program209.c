@@ -16,8 +16,6 @@ void Pattern()
         printf("\n\n");
     }
 
-     
-    
     
 }
 
