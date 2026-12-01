@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+
+    char Arr[50]={'\0'};
+    printf("enter string : \n");
+    scanf("%[^'\n']s",Arr);
+
+    printf("enter string is : %s\n",Arr);
+    return EXIT_SUCCESS;
+}

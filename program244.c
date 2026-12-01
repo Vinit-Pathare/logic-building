@@ -25,7 +25,7 @@ int main()
     printf("enter string : \n");
     scanf("%[^'\n]s",Arr);
 
-    iRet = StrLen(Arr); 
+    iRet = StrLenX(Arr); 
     printf("string lenght is : %d\n",iRet);
 
     return EXIT_SUCCESS;
