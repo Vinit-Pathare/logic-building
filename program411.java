@@ -1,5 +1,5 @@
  import java.util.*;
- class program409
+ class program411
   {
     public static void main(String[] args) 
     {
@@ -13,7 +13,7 @@
 
             System.out.println(aobj);
             System.out.println(aobj.size());//5
-            System.out.println(aobj.contains("70.5f"));
+            System.out.println(aobj.contains(70.5f));
             System.out.println(aobj.get(2));
 
             aobj.remove(2);

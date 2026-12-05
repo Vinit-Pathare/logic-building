@@ -11,9 +11,6 @@ void Display(int ptr[])
             printf("%d\n",ptr[iCnt]);
         }
         
-       
-       
-
     }
 
 int main()

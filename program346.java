@@ -63,7 +63,7 @@
         System.out.println("addition is"+iRet);
 
         fRet = Average(ptr);
-        System.out.println("addition is"+fRet);
+        System.out.println("Average is"+fRet);
             
         
         //step 3 Deallocate the memory

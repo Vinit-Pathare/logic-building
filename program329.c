@@ -12,7 +12,7 @@ float  Average(int Arr[],int iLength)
             iSum = iSum + Arr[iCnt];
             
         }
-        return (float)(iSum/iLength);
+        return (float)iSum/iLength;
     }
 
 int  Summation(int Arr[],int iLength)

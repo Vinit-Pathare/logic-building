@@ -16,7 +16,7 @@ int main()
 
 
     //3-free the memory
-    delete ptr;
+    delete[] ptr;
 
     
 
