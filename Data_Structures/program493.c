@@ -1,0 +1,103 @@
+#include <stdio.h>
+#include <stdlib.h>
+#pragma pack(1)
+                                                                            
+ typedef struct node
+{
+    int data; 
+    struct node *next;
+}NODE,*PNODE,**PPNODE;
+
+void InsertFirst(PPNODE First,int iNo)
+{
+    PNODE newn = NULL;
+
+    newn = (PNODE)malloc(sizeof(NODE));
+
+    newn->data = iNo;
+    newn->next=NULL;
+
+    if (*First == NULL)//IF LL IS EMPTY
+    {
+        *First = newn;
+    }
+    else //if ll contains at least 1 node
+    {
+        newn->next=*First;
+        *First=newn;
+    }
+    
+}
+
+void InsertLast(PPNODE First,int iNo)
+{
+    
+    PNODE newn = NULL;
+
+    newn = (PNODE)malloc(sizeof(NODE));
+
+    newn->data = iNo;
+    newn->next=NULL;
+
+    if (*First == NULL)//IF LL IS EMPTY
+    {
+        *First = newn;
+    }
+    else //if ll contains at least 1 node
+    {
+        
+    }
+}
+
+
+void Display(PNODE First)
+{
+    printf("elements of the linklist are : \n");
+
+    while (First!=NULL)
+    {
+        printf("|%d|->",First->data);
+        First = First->next;
+    }
+    printf("NULL\n");
+    
+}
+
+int Count(PNODE First)
+{
+    int iCount = 0;
+    
+    while (First!=NULL)
+    {
+       iCount++;
+        First = First->next;
+    }
+    return iCount;
+}
+
+
+int main()
+{
+    PNODE head = NULL;
+    int iRet = 0;
+
+    InsertFirst(&head,51);
+    InsertFirst(&head,21);
+    InsertFirst(&head,11);
+
+    Display(head);
+
+    iRet = Count(head);
+    printf("number of nodes are : %d\n",iRet);
+
+    InsertLast(&head,101);
+    InsertLast(&head,111);
+    InsertLast(&head,121);
+
+    Display(head);
+
+     iRet = Count(head);
+    printf("number of nodes are : %d\n",iRet);
+   
+    return EXIT_SUCCESS;
+}
