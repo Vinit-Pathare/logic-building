@@ -1,35 +1,32 @@
-#include <stdio.h>
-#include <stdlib.h>
+#include<stdio.h>
+#include<stdlib.h>
 
 int Factorial(int iNo)
 {
-   static int iCnt =1;
-   static int iSum =1;
+    static int iCnt = 1;
+    static int iSum = 1;
 
-    if(iCnt<=iNo)
+    if(iCnt <= iNo)
     {
-   
-      iSum = iSum * iCnt;
-      iCnt++;
-      Factorial(iNo);
-      
-   }
-   return iSum;
+        iSum = iSum * iCnt;
+        iCnt++;
+        Factorial(iNo);
+    }
 
+    return iSum;
 }
 
 int main()
 {
-   int iValue = 0;
-   int iRet = 0;
+    int iValue = 0;
+    int iRet = 0;
 
-   printf("enter the frequency : \n");
-   scanf("%d",&iValue);
+    printf("Enter the frequency : \n");
+    scanf("%d",&iValue);
 
-   iRet = Factorial(iValue);
+    iRet = Factorial(iValue);
 
-    printf("Factorial is :%d\n",iRet);
-    
+    printf("Factorial is : %d\n",iRet);
     
     return EXIT_SUCCESS;
 }

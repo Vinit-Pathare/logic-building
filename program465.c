@@ -1,24 +1,24 @@
-#include <stdio.h>
-#include <stdlib.h>
+#include<stdio.h>
+#include<stdlib.h>
 
 void Display(int iNo)
 {
-  static int iCnt =1;
-     
-  if (iCnt<=iNo)
+    static int iCnt = 1;
+
+    if(iCnt <= iNo)
     {
-      printf("* \n");
-      iCnt++;
-      Display(iNo);
-   }
+        printf("*\n");
+        iCnt++;
+        Display(iNo);
+    }
 }
 
 int main()
 {
-   int iValue = 0;
+    int iValue = 0;
 
-   printf("enter the frequency : \n");
-   scanf("%d",&iValue);
+    printf("Enter the frequency : \n");
+    scanf("%d",&iValue);
 
     Display(iValue);
 
