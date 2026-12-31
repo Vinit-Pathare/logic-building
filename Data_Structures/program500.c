@@ -172,7 +172,9 @@ void InsertAtPos(PPNODE first, int iNo, int iPos)
 }
 
 void DeleteAtPos(PPNODE first, int iPos)
-{}
+{
+    
+}
 
 int main()
 {
